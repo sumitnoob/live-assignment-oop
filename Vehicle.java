@@ -1,0 +1,16 @@
+class Vehicle{
+    //Taking two private variable
+    private String brand;
+    private String color;
+    //Public Constractor
+    public Vehicle(String brand, String color){
+        this.brand = brand;
+        this.color = color;
+    }
+    //Public method
+    public void Drive(){
+        System.out.println("Vehicle Brand : "+ brand);
+        System.out.println("Vehicle Color : "+ color);
+        System.out.println("Vehicle is starting.....");
+    }
+}
